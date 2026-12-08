@@ -1,6 +1,6 @@
 # Raiz Capital
 
-Tela de visão geral da Raiz Capital, desenvolvida em **HTML**, **CSS** e **Tailwind CSS**, como parte da Fase 3 do projeto FIAP.
+Tela de visão geral da Raiz Capital, desenvolvida em **HTML**, **CSS** e **Tailwind CSS**, como parte da Fase 4 do projeto FIAP.
 
 ## Como abrir
 1. Baixe ou clone este repositório.
